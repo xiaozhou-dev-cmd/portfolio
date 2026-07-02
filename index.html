@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>云帆科技 - 企业数字化转型专家</title>
+    <meta name="description" content="云帆科技，为企业提供网站建设、小程序开发、SaaS平台搭建等一站式数字化解决方案。">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome 6 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- ==================== 导航栏 ==================== -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-cloud"></i> 云帆科技
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">首页</a></li>
+                <li><a href="#about" class="nav-link">关于我们</a></li>
+                <li><a href="#services" class="nav-link">服务项目</a></li>
+                <li><a href="#portfolio" class="nav-link">案例展示</a></li>
+                <li><a href="#testimonials" class="nav-link">客户评价</a></li>
+                <li><a href="#contact" class="nav-link">联系我们</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary nav-btn">免费咨询</a>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== 首屏 Hero ==================== -->
+    <section class="hero" id="home">
+        <div class="hero-bg-particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <i class="fa-solid fa-rocket"></i> 助力 500+ 企业完成数字化升级
+            </div>
+            <h1 class="hero-title">
+                用技术驱动<br>
+                <span class="hero-highlight">企业数字化增长</span>
+            </h1>
+            <p class="hero-desc">
+                我们为企业提供从官网建设到SaaS平台开发的全链路技术服务。<br>
+                10年经验团队，让每一行代码都为你的业务服务。
+            </p>
+            <div class="hero-btns">
+                <a href="#contact" class="btn btn-primary btn-lg">
+                    获取方案报价 <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#portfolio" class="btn btn-outline btn-lg">
+                    <i class="fa-solid fa-play"></i> 查看案例
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-num" data-target="500">0</span>+
+                    <span class="hero-stat-label">服务客户</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-num" data-target="1200">0</span>+
+                    <span class="hero-stat-label">完成项目</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-num" data-target="99">0</span>%
+                    <span class="hero-stat-label">客户满意度</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,60 C360,120 720,0 1440,60 L1440,120 L0,120 Z" fill="#ffffff"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ==================== 特色亮点 ==================== -->
+    <section class="features section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">为什么选择我们</span>
+                <h2 class="section-title">不只是写代码，更是你的技术合伙人</h2>
+                <p class="section-desc">10年行业深耕，我们比一般外包更懂业务、更懂增长。</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-clock"></i></div>
+                    <h3>按时交付</h3>
+                    <p>分阶段明确里程碑，每阶段验收后再推进。平均提前2天完成交付，绝不拖延。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>源码交付</h3>
+                    <p>项目完成后交付全部源代码和文档，不绑定、不限制，你对产品有完全控制权。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h3>免费维护</h3>
+                    <p>上线后提供15天免费维护期，Bug即修、小调整免费，让你用得放心。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-arrows-spin"></i></div>
+                    <h3>持续迭代</h3>
+                    <p>项目上线不是结束。我们提供长期技术支持，随时响应你的新需求和功能升级。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 关于我们 ==================== -->
+    <section class="about section bg-light" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-img-main">
+                        <div class="about-img-placeholder">
+                            <i class="fa-solid fa-building-columns"></i>
+                            <span>公司办公环境</span>
+                        </div>
+                    </div>
+                    <div class="about-exp-card">
+                        <span class="about-exp-num">10+</span>
+                        <span class="about-exp-text">年行业经验</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-tag">关于云帆科技</span>
+                    <h2 class="section-title">一家真正懂业务的<br>技术团队</h2>
+                    <p>云帆科技成立于2016年，是一家专注于企业数字化解决方案的技术服务商。我们不只是外包公司 —— 我们深入理解你的业务逻辑，用技术手段解决真实的商业问题。</p>
+                    <p>团队核心成员来自一线互联网公司，拥有丰富的电商、SaaS、金融科技等领域经验。我们相信，好的技术方案应该像水一样，无缝融入你的业务流程。</p>
+                    <div class="about-values">
+                        <div class="value-item">
+                            <i class="fa-solid fa-circle-check"></i> 透明报价，绝无隐形消费
+                        </div>
+                        <div class="value-item">
+                            <i class="fa-solid fa-circle-check"></i> 源码交付，数据自主可控
+                        </div>
+                        <div class="value-item">
+                            <i class="fa-solid fa-circle-check"></i> 敏捷开发，每周同步进度
+                        </div>
+                        <div class="value-item">
+                            <i class="fa-solid fa-circle-check"></i> 长期合作，提供终身技术支持
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">了解更多</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 服务项目 ==================== -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">服务项目</span>
+                <h2 class="section-title">一站式数字化解决方案</h2>
+                <p class="section-desc">从官网到SaaS，从小程序到AI应用，覆盖企业数字化的每个环节。</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+                    <h3>企业官网建设</h3>
+                    <p>响应式设计，SEO友好，支持多语言。从展示型官网到营销型落地页，满足不同场景需求。</p>
+                    <span class="service-price">¥3,000 起</span>
+                    <a href="#contact" class="service-link">了解详情 <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                    <h3>小程序开发</h3>
+                    <p>微信/支付宝/抖音多端小程序，涵盖电商、预约、社区等场景。一次开发，多端覆盖。</p>
+                    <span class="service-price">¥5,000 起</span>
+                    <a href="#contact" class="service-link">了解详情 <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+                <div class="service-card featured">
+                    <div class="service-badge">🔥 热门</div>
+                    <div class="service-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                    <h3>SaaS 平台开发</h3>
+                    <p>定制化SaaS系统：CRM、ERP、OA、数据分析面板。支持多租户架构，灵活扩展。</p>
+                    <span class="service-price">¥15,000 起</span>
+                    <a href="#contact" class="service-link">了解详情 <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-robot"></i></div>
+                    <h3>AI 应用集成</h3>
+                    <p>智能客服、AI内容生成、数据分析、图像识别。将AI能力融入你的业务场景。</p>
+                    <span class="service-price">¥8,000 起</span>
+                    <a href="#contact" class="service-link">了解详情 <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                    <h3>电商系统搭建</h3>
+                    <p>B2C/B2B商城、分销系统、跨境独立站。支持多支付通道和物流对接。</p>
+                    <span class="service-price">¥10,000 起</span>
+                    <a href="#contact" class="service-link">了解详情 <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-server"></i></div>
+                    <h3>后台管理系统</h3>
+                    <p>数据面板、权限管理、报表导出、操作日志。为企业量身打造内部管理工具。</p>
+                    <span class="service-price">¥8,000 起</span>
+                    <a href="#contact" class="service-link">了解详情 <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 数据统计 ==================== -->
+    <section class="stats section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fa-solid fa-building"></i>
+                    <div class="stat-num"><span class="counter" data-target="500">0</span>+</div>
+                    <div class="stat-label">服务企业客户</div>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-solid fa-code"></i>
+                    <div class="stat-num"><span class="counter" data-target="1200">0</span>+</div>
+                    <div class="stat-label">完成项目</div>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-solid fa-users"></i>
+                    <div class="stat-num"><span class="counter" data-target="50">0</span>+</div>
+                    <div class="stat-label">技术团队成员</div>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-solid fa-star"></i>
+                    <div class="stat-num"><span class="counter" data-target="98">0</span>%</div>
+                    <div class="stat-label">客户好评率</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 案例展示 ==================== -->
+    <section class="portfolio section bg-light" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">案例展示</span>
+                <h2 class="section-title">他们已经在用我们的产品</h2>
+                <p class="section-desc">每个项目都是和客户深度共创的成果，来看看我们交付了什么。</p>
+            </div>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="website">企业官网</button>
+                <button class="filter-btn" data-filter="miniapp">小程序</button>
+                <button class="filter-btn" data-filter="saas">SaaS 平台</button>
+                <button class="filter-btn" data-filter="ecommerce">电商系统</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="website">
+                    <div class="portfolio-img">
+                        <div class="portfolio-placeholder">
+                            <i class="fa-solid fa-building"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h4>华瑞集团企业官网</h4>
+                            <p>响应式设计 / 多语言</p>
+                            <a href="#" class="portfolio-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="miniapp">
+                    <div class="portfolio-img">
+                        <div class="portfolio-placeholder" style="background: linear-gradient(135deg, #07c160, #06ad56);">
+                            <i class="fa-brands fa-weixin"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h4>鲜果派小程序商城</h4>
+                            <p>微信小程序 / 生鲜电商</p>
+                            <a href="#" class="portfolio-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="saas">
+                    <div class="portfolio-img">
+                        <div class="portfolio-placeholder" style="background: linear-gradient(135deg, #4f46e5, #7c3aed);">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h4>智策数据分析平台</h4>
+                            <p>SaaS / 数据可视化</p>
+                            <a href="#" class="portfolio-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="ecommerce">
+                    <div class="portfolio-img">
+                        <div class="portfolio-placeholder" style="background: linear-gradient(135deg, #ea580c, #dc2626);">
+                            <i class="fa-solid fa-store"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h4>品优生活跨境商城</h4>
+                            <p>跨境电商 / 多币种支付</p>
+                            <a href="#" class="portfolio-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="website">
+                    <div class="portfolio-img">
+                        <div class="portfolio-placeholder" style="background: linear-gradient(135deg, #0891b2, #06b6d4);">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h4>思达教育在线平台</h4>
+                            <p>教育门户 / 课程展示</p>
+                            <a href="#" class="portfolio-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="miniapp">
+                    <div class="portfolio-img">
+                        <div class="portfolio-placeholder" style="background: linear-gradient(135deg, #db2777, #e11d48);">
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h4>悦美预约小程序</h4>
+                            <p>服务预约 / 会员管理</p>
+                            <a href="#" class="portfolio-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-more">
+                <a href="#contact" class="btn btn-outline">查看更多案例 <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 客户评价 ==================== -->
+    <section class="testimonials section" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">客户评价</span>
+                <h2 class="section-title">听听客户怎么说</h2>
+                <p class="section-desc">500+ 企业的选择，口碑是最好的证明。</p>
+            </div>
+            <div class="testimonial-slider" id="testimonialSlider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"从需求沟通到最终交付，整个过程非常顺畅。团队不仅技术过硬，对业务的理解也很深，提出的优化建议帮我们省了不少成本。合作半年，已经上线了3个项目。"</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">张</div>
+                            <div>
+                                <h4>张建国</h4>
+                                <span>华瑞集团 · 技术总监</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"我们的小程序商城从0到1只用了3周。上线后第一个月就实现了10万+的GMV。云帆团队的响应速度真的让人放心，半夜出了bug也有人马上处理。"</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar" style="background:#ec4899;">李</div>
+                            <div>
+                                <h4>李晓梅</h4>
+                                <span>鲜果派 · 创始人</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"对比了5家外包公司，最终选择云帆是因为他们的方案最落地。没有花里胡哨的东西，每个功能点都说清楚了实现方式和工期。结果也完全对得起我们的选择。"</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar" style="background:#0891b2;">王</div>
+                            <div>
+                                <h4>王子轩</h4>
+                                <span>智策科技 · CEO</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-dots" id="testimonialDots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA 横幅 ==================== -->
+    <section class="cta section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>准备好开启你的数字化升级了吗？</h2>
+                <p>现在联系，免费获取一对一需求梳理 + 初步方案评估。没有套路，只有干货。</p>
+                <div class="cta-btns">
+                    <a href="#contact" class="btn btn-white btn-lg">
+                        立即免费咨询 <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="tel:400-888-8888" class="btn btn-outline-white btn-lg">
+                        <i class="fa-solid fa-phone"></i> 400-888-8888
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 联系我们 ==================== -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">联系我们</span>
+                <h2 class="section-title">聊聊你的项目</h2>
+                <p class="section-desc">填写下方表单，我们会在24小时内与你联系。方案评估和初步报价完全免费。</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-info-card">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <div>
+                            <h4>电话咨询</h4>
+                            <p>400-888-8888</p>
+                            <span>工作日 9:00 - 18:00</span>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>邮件联系</h4>
+                            <p>hello@yunfan.tech</p>
+                            <span>24小时内回复</span>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <i class="fa-brands fa-weixin"></i>
+                        <div>
+                            <h4>微信沟通</h4>
+                            <p>yunfan-tech</p>
+                            <span>扫码或搜索添加</span>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>公司地址</h4>
+                            <p>杭州市余杭区未来科技城</p>
+                            <span>欢迎预约到访</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">您的姓名 <span>*</span></label>
+                            <input type="text" id="name" placeholder="请输入姓名" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">手机号码 <span>*</span></label>
+                            <input type="tel" id="phone" placeholder="请输入手机号" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="company">公司名称</label>
+                        <input type="text" id="company" placeholder="请输入公司名称">
+                    </div>
+                    <div class="form-group">
+                        <label for="type">项目类型 <span>*</span></label>
+                        <select id="type" required>
+                            <option value="">请选择项目类型</option>
+                            <option value="website">企业官网</option>
+                            <option value="miniapp">小程序开发</option>
+                            <option value="saas">SaaS 平台</option>
+                            <option value="ecommerce">电商系统</option>
+                            <option value="ai">AI 应用</option>
+                            <option value="backend">后台管理系统</option>
+                            <option value="other">其他</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget">预算范围</label>
+                        <select id="budget">
+                            <option value="">请选择预算</option>
+                            <option value="lt5k">¥5,000 以下</option>
+                            <option value="5k-1w">¥5,000 - ¥10,000</option>
+                            <option value="1w-3w">¥10,000 - ¥30,000</option>
+                            <option value="3w-5w">¥30,000 - ¥50,000</option>
+                            <option value="gt5w">¥50,000 以上</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">需求描述 <span>*</span></label>
+                        <textarea id="message" rows="4" placeholder="请简单描述你的项目需求，越详细越好（例如：需要什么功能、参考哪个网站、预计上线时间等）" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg btn-full">
+                        <i class="fa-solid fa-paper-plane"></i> 提交需求，获取免费报价
+                    </button>
+                    <p class="form-note">提交即表示你同意我们的<a href="#">隐私政策</a>。我们不会将你的信息泄露给第三方。</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 页脚 ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-about">
+                    <a href="#" class="footer-logo">
+                        <i class="fa-solid fa-cloud"></i> 云帆科技
+                    </a>
+                    <p>用技术驱动企业数字化增长。<br>成立于2016年，服务500+企业客户。</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fa-brands fa-weixin"></i></a>
+                        <a href="#"><i class="fa-brands fa-weibo"></i></a>
+                        <a href="#"><i class="fa-brands fa-zhihu"></i></a>
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>服务项目</h4>
+                    <ul>
+                        <li><a href="#services">企业官网建设</a></li>
+                        <li><a href="#services">小程序开发</a></li>
+                        <li><a href="#services">SaaS 平台开发</a></li>
+                        <li><a href="#services">AI 应用集成</a></li>
+                        <li><a href="#services">电商系统搭建</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>关于我们</h4>
+                    <ul>
+                        <li><a href="#about">公司介绍</a></li>
+                        <li><a href="#portfolio">成功案例</a></li>
+                        <li><a href="#testimonials">客户评价</a></li>
+                        <li><a href="#">加入我们</a></li>
+                        <li><a href="#">新闻动态</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>联系方式</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-phone"></i> 400-888-8888</li>
+                        <li><i class="fa-solid fa-envelope"></i> hello@yunfan.tech</li>
+                        <li><i class="fa-brands fa-weixin"></i> yunfan-tech</li>
+                        <li><i class="fa-solid fa-location-dot"></i> 杭州市余杭区未来科技城</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 - 2026 云帆科技 YunFan Tech. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">隐私政策</a>
+                    <a href="#">服务条款</a>
+                    <a href="#">网站地图</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== 回到顶部 ==================== -->
+    <button class="back-to-top" id="backToTop" title="回到顶部">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logo 设计方案 — 前端开发者小舟</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+    background: #f1f5f9;
+    padding: 40px 20px;
+}
+h1 { text-align: center; color: #0f172a; margin-bottom: 8px; font-size: 28px; }
+.subtitle { text-align: center; color: #64748b; margin-bottom: 48px; font-size: 14px; }
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06);
+    transition: all .3s;
+}
+.card:hover { box-shadow: 0 8px 30px rgba(0,0,0,.12); transform: translateY(-2px); }
+.card h3 { font-size: 15px; color: #334155; margin-top: 16px; }
+.card .tag { font-size: 12px; color: #64748b; margin-top: 4px; }
+.logo-box {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 24px;
+    background: #f8fafc;
+    border: 1px dashed #e2e8f0;
+}
+svg { display: block; }
+</style>
+</head>
+<body>
+
+<h1>🎨 Logo 设计方案</h1>
+<p class="subtitle">前端开发者小舟 — 用于一品威客头像 &amp; 品牌标识</p>
+
+<div class="grid">
+
+<!-- 方案1：舟字标 -->
+<div class="card">
+    <div class="logo-box">
+        <svg width="140" height="140" viewBox="0 0 140 140">
+            <defs>
+                <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#2563eb"/>
+                    <stop offset="100%" style="stop-color:#06b6d4"/>
+                </linearGradient>
+            </defs>
+            <rect x="20" y="20" width="100" height="100" rx="24" fill="url(#g1)"/>
+            <text x="70" y="84" text-anchor="middle" font-size="48" font-weight="900"
+                  fill="white" font-family="'Microsoft YaHei','PingFang SC',sans-serif">舟</text>
+        </svg>
+    </div>
+    <h3>方案一：中文「舟」字标</h3>
+    <p class="tag">稳重|亲切|国内客户首选</p>
+</div>
+
+<!-- 方案2：小帆船几何标 -->
+<div class="card">
+    <div class="logo-box">
+        <svg width="140" height="140" viewBox="0 0 140 140">
+            <defs>
+                <linearGradient id="g2a" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#2563eb"/>
+                    <stop offset="100%" style="stop-color:#1d4ed8"/>
+                </linearGradient>
+                <linearGradient id="g2b" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#06b6d4"/>
+                    <stop offset="100%" style="stop-color:#0891b2"/>
+                </linearGradient>
+            </defs>
+            <!-- 船体 -->
+            <path d="M24 100 Q24 80 50 78 L110 78 Q125 80 118 100 Z" fill="url(#g2a)" rx="6"/>
+            <!-- 帆 -->
+            <path d="M80 78 L80 30 L108 75 Z" fill="url(#g2b)" opacity="0.9"/>
+            <!-- 水波纹 -->
+            <path d="M18 105 Q35 98 52 105 Q69 112 86 105 Q103 98 120 105" fill="none" stroke="#06b6d4" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+    </div>
+    <h3>方案二：帆船图形标</h3>
+    <p class="tag">小舟=船|有记忆点|独特</p>
+</div>
+
+<!-- 方案3：XZ字母标 -->
+<div class="card">
+    <div class="logo-box">
+        <svg width="140" height="140" viewBox="0 0 140 140">
+            <defs>
+                <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#4f46e5"/>
+                    <stop offset="100%" style="stop-color:#7c3aed"/>
+                </linearGradient>
+            </defs>
+            <circle cx="70" cy="70" r="52" fill="url(#g3)"/>
+            <text x="70" y="82" text-anchor="middle" font-size="36" font-weight="900"
+                  fill="white" font-family="Arial,sans-serif" letter-spacing="2">XZ</text>
+        </svg>
+    </div>
+    <h3>方案三：XZ 双字母标</h3>
+    <p class="tag">国际化|简约|头像清晰</p>
+</div>
+
+<!-- 方案4：代码标签 + 舟 -->
+<div class="card">
+    <div class="logo-box">
+        <svg width="140" height="140" viewBox="0 0 140 140">
+            <defs>
+                <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#0f172a"/>
+                    <stop offset="100%" style="stop-color:#334155"/>
+                </linearGradient>
+            </defs>
+            <rect x="20" y="20" width="100" height="100" rx="24" fill="url(#g4)"/>
+            <text x="70" y="60" text-anchor="middle" font-size="18" font-weight="900"
+                  fill="#06b6d4" font-family="Consolas,monospace">&lt;/&gt;</text>
+            <text x="70" y="96" text-anchor="middle" font-size="34" font-weight="900"
+                  fill="white" font-family="'Microsoft YaHei','PingFang SC',sans-serif">舟</text>
+        </svg>
+    </div>
+    <h3>方案四：代码 + 舟</h3>
+    <p class="tag">程序员属性|中文名|辨识度高</p>
+</div>
+
+<!-- 方案5：圆形波纹标 -->
+<div class="card">
+    <div class="logo-box">
+        <svg width="140" height="140" viewBox="0 0 140 140">
+            <defs>
+                <linearGradient id="g5" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" style="stop-color:#2563eb"/>
+                    <stop offset="100%" style="stop-color:#06b6d4"/>
+                </linearGradient>
+            </defs>
+            <circle cx="70" cy="70" r="56" fill="url(#g5)"/>
+            <!-- 水波纹 -->
+            <path d="M34 54 Q52 46 70 54 Q88 62 106 54" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M30 74 Q48 66 70 74 Q92 82 110 74" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M38 94 Q56 86 70 94 Q84 102 102 94" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="3" stroke-linecap="round"/>
+            <!-- 小帆船 -->
+            <path d="M56 82 L58 54 L74 80 Z" fill="white" opacity="0.95"/>
+        </svg>
+    </div>
+    <h3>方案五：水波帆船标</h3>
+    <p class="tag">意境|设计感|品牌故事</p>
+</div>
+
+<!-- 方案6：极简舟形线 -->
+<div class="card">
+    <div class="logo-box">
+        <svg width="140" height="140" viewBox="0 0 140 140">
+            <defs>
+                <linearGradient id="g6" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" style="stop-color:#2563eb"/>
+                    <stop offset="100%" style="stop-color:#06b6d4"/>
+                </linearGradient>
+            </defs>
+            <!-- 舟的象形线条 -->
+            <path d="M30 90 Q32 60 70 50 Q108 60 110 90" fill="none" stroke="url(#g6)" stroke-width="8" stroke-linecap="round"/>
+            <!-- 帆 -->
+            <line x1="70" y1="50" x2="70" y2="28" stroke="#1d4ed8" stroke-width="6" stroke-linecap="round"/>
+            <line x1="70" y1="30" x2="94" y2="56" stroke="#06b6d4" stroke-width="5" stroke-linecap="round"/>
+            <!-- 下方文字 -->
+            <text x="70" y="126" text-anchor="middle" font-size="13" font-weight="700"
+                  fill="#475569" font-family="Arial,sans-serif" letter-spacing="4">小舟</text>
+        </svg>
+    </div>
+    <h3>方案六：极简舟形线</h3>
+    <p class="tag">极简|文艺|年轻化</p>
+</div>
+
+</div>
+
+</body>
+</html>

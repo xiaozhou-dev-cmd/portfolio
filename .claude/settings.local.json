@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:www.fiverr.com)",
+      "WebFetch(domain:www.upwork.com)",
+      "WebFetch(domain:task.epwk.com)",
+      "Bash(start *)",
+      "WebFetch(domain:task.zbj.com)",
+      "Bash(cp \"C:/Users/30868/Pictures/Screenshots/屏幕截图 2026-07-02 081828.png\" \"D:/vscode/screenshots/01-企业官网-Hero.png\")",
+      "Bash(cp \"C:/Users/30868/Pictures/Screenshots/屏幕截图 2026-07-02 081850.png\" \"D:/vscode/screenshots/02-企业官网-服务.png\")",
+      "Bash(cp \"C:/Users/30868/Pictures/Screenshots/屏幕截图 2026-07-02 081918.png\" \"D:/vscode/screenshots/03-企业官网-案例.png\")",
+      "Bash(cp \"C:/Users/30868/Pictures/Screenshots/屏幕截图 2026-07-02 081941.png\" \"D:/vscode/screenshots/04-SaaS落地页-Hero.png\")",
+      "Bash(cp \"C:/Users/30868/Pictures/Screenshots/屏幕截图 2026-07-02 082008.png\" \"D:/vscode/screenshots/05-SaaS落地页-定价.png\")",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git config *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}

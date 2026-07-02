@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>作品集预览 — 前端开发者小舟</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system,"PingFang SC","Microsoft YaHei",sans-serif; background: #0f172a; color: white; }
+.topbar {
+    position: sticky; top: 0; z-index: 999;
+    background: rgba(15,23,42,.95); backdrop-filter: blur(20px);
+    padding: 16px 24px; display: flex; align-items: center; gap: 16px;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    flex-wrap: wrap;
+}
+.topbar h2 { font-size: 18px; white-space: nowrap; }
+.topbar .info { font-size: 12px; color: rgba(255,255,255,.5); margin-left: auto; }
+.btn-group { display: flex; gap: 6px; }
+.btn {
+    padding: 8px 18px; border-radius: 8px; font-size: 13px; font-weight: 600;
+    border: 1px solid rgba(255,255,255,.2); background: transparent; color: rgba(255,255,255,.7);
+    cursor: pointer; transition: .2s;
+}
+.btn:hover, .btn.active { background: #2563eb; border-color: #2563eb; color: white; }
+.screen {
+    border: none; width: 100%; height: calc(100vh - 65px);
+    transition: opacity .15s;
+}
+.screen.hidden { display: none; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+    <h2>📂 作品集预览</h2>
+    <div class="btn-group" id="tabs">
+        <button class="btn active" data-target="frame1">🏢 企业官网</button>
+        <button class="btn" data-target="frame2">🚀 SaaS 落地页</button>
+        <button class="btn" data-target="frame3">📝 技术博客</button>
+    </div>
+    <span class="info">按 F11 全屏 → Ctrl+Shift+S 截图 → 保存到 screenshots\</span>
+</div>
+
+<iframe id="frame1" class="screen" src="../index.html"></iframe>
+<iframe id="frame2" class="screen hidden" src="../portfolio/landing-page/index.html"></iframe>
+<iframe id="frame3" class="screen hidden" src="../portfolio/blog/index.html"></iframe>
+
+<script>
+document.querySelectorAll('#tabs .btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+        document.querySelectorAll('#tabs .btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        document.querySelectorAll('.screen').forEach(s => s.classList.add('hidden'));
+        document.getElementById(this.dataset.target).classList.remove('hidden');
+    });
+});
+</script>
+</body>
+</html>

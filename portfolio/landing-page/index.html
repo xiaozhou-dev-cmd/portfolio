@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>智策 — AI 数据分析平台 | 让数据驱动增长</title>
+<meta name="description" content="智策是一款AI驱动的数据分析平台，帮助企业快速洞察业务趋势，做出更聪明的决策。">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root {
+    --primary: #6366f1;
+    --primary-dark: #4f46e5;
+    --primary-light: #eef2ff;
+    --dark: #0f172a;
+    --gray-700: #334155;
+    --gray-500: #64748b;
+    --gray-200: #e2e8f0;
+    --gray-50: #f8fafc;
+    --white: #fff;
+    --green: #10b981;
+    --radius: 12px;
+    --radius-lg: 20px;
+    --shadow: 0 4px 24px rgba(0,0,0,.08);
+    --shadow-lg: 0 16px 48px rgba(0,0,0,.12);
+    --max-width: 1140px;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+    font-size: 16px; color: var(--gray-700); line-height: 1.7;
+    overflow-x: hidden;
+}
+a { text-decoration: none; color: inherit; }
+.container { max-width: var(--max-width); margin:0 auto; padding: 0 24px; }
+.section { padding: 100px 0; }
+
+/* Nav */
+nav {
+    position: fixed; top:0; left:0; width:100%; z-index: 100;
+    padding: 16px 0; transition: .3s;
+}
+nav.scrolled { background: rgba(255,255,255,.95); backdrop-filter: blur(20px); box-shadow: 0 1px 8px rgba(0,0,0,.06); }
+nav .container { display: flex; align-items: center; justify-content: space-between; }
+.logo { font-size: 22px; font-weight: 800; color: var(--white); display: flex; align-items: center; gap: 8px; }
+nav.scrolled .logo { color: var(--dark); }
+.logo i { color: var(--primary); font-size: 26px; }
+.nav-links { display: flex; gap: 8px; align-items: center; }
+.nav-links a { padding: 8px 16px; border-radius: 8px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,.85); }
+nav.scrolled .nav-links a { color: var(--gray-700); }
+.nav-links a:hover { color: var(--white); background: rgba(255,255,255,.15); }
+nav.scrolled .nav-links a:hover { color: var(--primary); background: var(--primary-light); }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 10px 22px; border-radius: 8px; font-size: 14px; font-weight: 600; transition: .3s; border: none; cursor: pointer; }
+.btn-primary { background: var(--primary); color: white; }
+.btn-primary:hover { background: var(--primary-dark); transform: translateY(-1px); box-shadow: 0 8px 24px rgba(99,102,241,.35); }
+.btn-lg { padding: 14px 32px; font-size: 16px; border-radius: var(--radius); }
+.btn-outline { background: transparent; color: var(--white); border: 1.5px solid rgba(255,255,255,.4); }
+nav.scrolled .btn-outline { color: var(--primary); border-color: var(--primary); }
+.btn-white { background: white; color: var(--primary); }
+.btn-white:hover { box-shadow: 0 8px 24px rgba(255,255,255,.3); }
+.btn-full { width: 100%; justify-content: center; }
+
+/* Hero */
+.hero {
+    min-height: 100vh; display: flex; align-items: center;
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #312e81 100%);
+    position: relative; overflow: hidden;
+}
+.hero::before {
+    content: ''; position: absolute; top: -50%; right: -20%;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(99,102,241,.3) 0%, transparent 70%);
+    border-radius: 50%;
+}
+.hero::after {
+    content: ''; position: absolute; bottom: -30%; left: -10%;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(129,140,248,.2) 0%, transparent 70%);
+    border-radius: 50%;
+}
+.hero .container { position: relative; z-index: 2; text-align: center; color: white; padding-top: 60px; }
+.hero-badge { display: inline-flex; align-items: center; gap: 6px; padding: 6px 16px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.15); border-radius: 50px; font-size: 13px; margin-bottom: 32px; }
+.hero h1 { font-size: 56px; font-weight: 900; line-height: 1.15; margin-bottom: 20px; }
+.hero h1 span { background: linear-gradient(to right, #a5b4fc, #67e8f9); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.hero p { font-size: 18px; color: rgba(255,255,255,.7); max-width: 600px; margin: 0 auto 40px; line-height: 1.8; }
+.hero-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 60px; }
+.hero-mockup { max-width: 880px; margin: 0 auto; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: var(--radius-lg); padding: 16px; }
+.mockup-bar { display: flex; gap: 8px; margin-bottom: 12px; }
+.mockup-bar span { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,.3); }
+.mockup-content { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.mockup-content div { height: 70px; border-radius: 8px; background: rgba(255,255,255,.06); }
+
+/* Features */
+.features-header { text-align: center; margin-bottom: 64px; }
+.features-header span { display: inline-block; padding: 5px 14px; background: var(--primary-light); color: var(--primary); border-radius: 50px; font-size: 13px; font-weight: 700; margin-bottom: 16px; }
+.features-header h2 { font-size: 36px; font-weight: 800; color: var(--dark); margin-bottom: 12px; }
+.features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.feat-card { padding: 32px 28px; border-radius: var(--radius); border: 1px solid var(--gray-200); transition: .3s; }
+.feat-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: transparent; }
+.feat-icon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 20px; }
+.feat-icon.blue { background: #eef2ff; color: #6366f1; }
+.feat-icon.green { background: #ecfdf5; color: #10b981; }
+.feat-icon.orange { background: #fff7ed; color: #f97316; }
+.feat-icon.purple { background: #faf5ff; color: #a855f7; }
+.feat-icon.cyan { background: #ecfeff; color: #06b6d4; }
+.feat-icon.rose { background: #fff1f2; color: #f43f5e; }
+.feat-card h3 { font-size: 17px; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
+.feat-card p { font-size: 14px; color: var(--gray-500); line-height: 1.7; }
+
+/* Pricing */
+.pricing { background: var(--gray-50); }
+.pricing-header { text-align: center; margin-bottom: 64px; }
+.pricing-header span { display: inline-block; padding: 5px 14px; background: var(--primary-light); color: var(--primary); border-radius: 50px; font-size: 13px; font-weight: 700; margin-bottom: 16px; }
+.pricing-header h2 { font-size: 36px; font-weight: 800; color: var(--dark); margin-bottom: 12px; }
+.pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 960px; margin: 0 auto; }
+.pricing-card { background: white; padding: 40px 32px; border-radius: var(--radius-lg); border: 1px solid var(--gray-200); position: relative; transition: .3s; }
+.pricing-card.featured { border-color: var(--primary); box-shadow: 0 0 0 4px rgba(99,102,241,.1); transform: scale(1.04); }
+.pricing-card.featured .badge { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); padding: 6px 20px; background: var(--primary); color: white; border-radius: 50px; font-size: 12px; font-weight: 700; }
+.pricing-card h3 { font-size: 18px; color: var(--dark); margin-bottom: 8px; }
+.pricing-card .price { font-size: 48px; font-weight: 900; color: var(--dark); margin-bottom: 4px; }
+.pricing-card .price span { font-size: 16px; font-weight: 500; color: var(--gray-500); }
+.pricing-card .desc { font-size: 14px; color: var(--gray-500); margin-bottom: 28px; }
+.pricing-card ul { list-style: none; margin-bottom: 32px; }
+.pricing-card ul li { padding: 8px 0; font-size: 14px; color: var(--gray-700); display: flex; align-items: center; gap: 10px; }
+.pricing-card ul li i { color: var(--green); font-size: 14px; }
+
+/* Testimonials */
+.testimonial-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.testimonial-card { padding: 28px; border-radius: var(--radius); border: 1px solid var(--gray-200); background: white; }
+.testimonial-card .stars { color: #f59e0b; margin-bottom: 12px; font-size: 14px; }
+.testimonial-card p { font-size: 14px; color: var(--gray-500); line-height: 1.8; margin-bottom: 16px; }
+.testimonial-card .author { display: flex; align-items: center; gap: 10px; }
+.testimonial-card .author .avatar { width: 36px; height: 36px; border-radius: 50%; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; }
+.testimonial-card .author h4 { font-size: 14px; color: var(--dark); }
+.testimonial-card .author span { font-size: 12px; color: var(--gray-500); }
+
+/* CTA */
+.cta { background: linear-gradient(135deg, #4f46e5 0%, #6366f1 50%, #818cf8 100%); padding: 80px 0; }
+.cta-box { text-align: center; color: white; }
+.cta-box h2 { font-size: 36px; font-weight: 800; margin-bottom: 12px; }
+.cta-box p { font-size: 16px; color: rgba(255,255,255,.75); margin-bottom: 32px; }
+.cta-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+/* Footer */
+footer { padding: 24px 0; text-align: center; font-size: 13px; color: var(--gray-500); border-top: 1px solid var(--gray-200); }
+
+@media (max-width: 768px) {
+    .hero h1 { font-size: 32px; }
+    .features-grid { grid-template-columns: 1fr; }
+    .pricing-grid { grid-template-columns: 1fr; }
+    .pricing-card.featured { transform: none; }
+    .testimonial-grid { grid-template-columns: 1fr; }
+    .mockup-content { grid-template-columns: repeat(2, 1fr); }
+    .nav-links { display: none; }
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+    <div class="container">
+        <a href="#" class="logo"><i class="fa-solid fa-chart-line"></i> 智策</a>
+        <div class="nav-links">
+            <a href="#features">功能</a>
+            <a href="#pricing">价格</a>
+            <a href="#testimonials">客户评价</a>
+            <a href="#" class="btn btn-outline">登录</a>
+            <a href="#" class="btn btn-primary">免费试用</a>
+        </div>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-badge"><i class="fa-solid fa-rocket"></i> 已服务 3,000+ 企业客户</div>
+        <h1>让数据开口说话<br><span>AI 驱动业务增长</span></h1>
+        <p>接入数据源，自动生成可视化分析报告。无需技术团队，5分钟上手，洞察业务趋势从未如此简单。</p>
+        <div class="hero-btns">
+            <a href="#" class="btn btn-white btn-lg">免费开始使用 <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#" class="btn btn-outline btn-lg"><i class="fa-solid fa-play"></i> 观看演示</a>
+        </div>
+        <div class="hero-mockup">
+            <div class="mockup-bar"><span></span><span></span><span></span></div>
+            <div class="mockup-content">
+                <div style="height: 140px; grid-column: span 2;"></div>
+                <div style="height: 140px;"></div>
+                <div style="height: 140px;"></div>
+                <div></div><div></div><div style="grid-column: span 2;"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="features">
+    <div class="container">
+        <div class="features-header">
+            <span>核心功能</span>
+            <h2>数据分析，从未如此简单</h2>
+        </div>
+        <div class="features-grid">
+            <div class="feat-card"><div class="feat-icon blue"><i class="fa-solid fa-plug"></i></div><h3>一键接入数据源</h3><p>支持 MySQL、PostgreSQL、Excel、飞书表格等 20+ 数据源，3 步完成连接。</p></div>
+            <div class="feat-card"><div class="feat-icon green"><i class="fa-solid fa-wand-magic-sparkles"></i></div><h3>AI 自动分析</h3><p>输入自然语言问题，AI 自动生成 SQL 并产出可视化图表，不懂代码也能深度分析。</p></div>
+            <div class="feat-card"><div class="feat-icon orange"><i class="fa-solid fa-chart-pie"></i></div><h3>智能仪表盘</h3><p>拖拽即可创建专属数据看板，实时更新，支持大屏投屏展示。</p></div>
+            <div class="feat-card"><div class="feat-icon purple"><i class="fa-solid fa-bell"></i></div><h3>异常预警</h3><p>设定关键指标阈值，数据异常时自动通过企微/钉钉/邮件告警，比问题先到一步。</p></div>
+            <div class="feat-card"><div class="feat-icon cyan"><i class="fa-solid fa-users"></i></div><h3>团队协作</h3><p>多人实时编辑同一份报告，评论、批注、版本历史一应俱全。</p></div>
+            <div class="feat-card"><div class="feat-icon rose"><i class="fa-solid fa-shield-halved"></i></div><h3>企业级安全</h3><p>数据加密传输，SOC2 认证，支持私有化部署，满足金融级安全标准。</p></div>
+        </div>
+    </div>
+</section>
+
+<section class="pricing section" id="pricing">
+    <div class="container">
+        <div class="pricing-header">
+            <span>定价方案</span>
+            <h2>从小团队到企业级，按需选择</h2>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>入门版</h3>
+                <div class="price">¥99<span>/月</span></div>
+                <p class="desc">适合个人或小团队起步</p>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> 3 个数据源接入</li>
+                    <li><i class="fa-solid fa-check"></i> 10 个仪表盘</li>
+                    <li><i class="fa-solid fa-check"></i> AI 问答 100 次/月</li>
+                    <li><i class="fa-solid fa-check"></i> 邮件支持</li>
+                </ul>
+                <a href="#" class="btn btn-outline btn-full">开始试用</a>
+            </div>
+            <div class="pricing-card featured">
+                <div class="badge">🔥 最受欢迎</div>
+                <h3>专业版</h3>
+                <div class="price">¥299<span>/月</span></div>
+                <p class="desc">适合成长型团队</p>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> 无限数据源接入</li>
+                    <li><i class="fa-solid fa-check"></i> 无限仪表盘</li>
+                    <li><i class="fa-solid fa-check"></i> AI 问答 1,000 次/月</li>
+                    <li><i class="fa-solid fa-check"></i> 团队协作（最多 10 人）</li>
+                    <li><i class="fa-solid fa-check"></i> 优先客服支持</li>
+                </ul>
+                <a href="#" class="btn btn-primary btn-full">免费试用 14 天</a>
+            </div>
+            <div class="pricing-card">
+                <h3>企业版</h3>
+                <div class="price">¥999<span>/月</span></div>
+                <p class="desc">适合大型企业</p>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> 专业版全部功能</li>
+                    <li><i class="fa-solid fa-check"></i> 无限团队成员</li>
+                    <li><i class="fa-solid fa-check"></i> 私有化部署</li>
+                    <li><i class="fa-solid fa-check"></i> SSO / 权限管控</li>
+                    <li><i class="fa-solid fa-check"></i> 专属客户成功经理</li>
+                </ul>
+                <a href="#" class="btn btn-outline btn-full">联系销售</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="testimonials">
+    <div class="container">
+        <div class="features-header">
+            <span>客户评价</span>
+            <h2>他们已经在用智策</h2>
+        </div>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p>"以前出周报要花半天手动拉数据做表，现在接入智策后直接生成，5分钟搞定。AI问答功能特别好用，老板问啥我直接问AI就行。"</p>
+                <div class="author"><div class="avatar">李</div><div><h4>李明远</h4><span>某电商公司 · 运营总监</span></div></div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p>"对比了市面上五六款BI工具，智策的AI分析能力是最突出的。我们的业务同学不需要学SQL也能做深度分析，效率提升了至少3倍。"</p>
+                <div class="author"><div class="avatar" style="background:#10b981;">张</div><div><h4>张雪琳</h4><span>某SaaS公司 · 数据负责人</span></div></div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p>"私有化部署很顺利，安全团队审核一次就过了。现在全公司都在用，大屏上投实时数据看板，领导路过都会停下来看一眼。"</p>
+                <div class="author"><div class="avatar" style="background:#f97316;">王</div><div><h4>王子轩</h4><span>某金融机构 · CTO</span></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container cta-box">
+        <h2>准备好让数据驱动增长了吗？</h2>
+        <p>免费试用 14 天，无需信用卡，随时可取消。</p>
+        <div class="cta-btns">
+            <a href="#" class="btn btn-white btn-lg">免费开始使用 <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#" class="btn btn-outline btn-lg"><i class="fa-solid fa-calendar"></i> 预约 Demo</a>
+        </div>
+    </div>
+</section>
+
+<footer><div class="container">© 2024-2026 智策科技. All rights reserved.</div></footer>
+
+<script>
+window.addEventListener('scroll', function() {
+    document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 60);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>前端开发者小舟 — 技术博客</title>
+<meta name="description" content="分享前端开发、网站建设、小程序开发的实战经验和教程。">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root {
+    --primary: #2563eb;
+    --primary-light: #dbeafe;
+    --dark: #0f172a;
+    --gray-900: #111827;
+    --gray-700: #334155;
+    --gray-500: #64748b;
+    --gray-300: #cbd5e1;
+    --gray-100: #f1f5f9;
+    --white: #fff;
+    --radius: 10px;
+    --max-width: 1080px;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+    font-size: 16px; color: var(--gray-700); line-height: 1.75;
+    background: var(--gray-100);
+}
+a { text-decoration: none; color: inherit; }
+.container { max-width: var(--max-width); margin:0 auto; padding: 0 24px; }
+
+/* Header */
+.header {
+    background: var(--white);
+    border-bottom: 1px solid var(--gray-300);
+    padding: 16px 0;
+    position: sticky; top:0; z-index: 100;
+}
+.header .container { display: flex; align-items: center; justify-content: space-between; }
+.header-logo { font-size: 20px; font-weight: 800; color: var(--dark); display: flex; align-items: center; gap: 8px; }
+.header-logo i { color: var(--primary); }
+.header-nav { display: flex; gap: 20px; }
+.header-nav a { font-size: 14px; font-weight: 500; color: var(--gray-500); transition: .2s; }
+.header-nav a:hover, .header-nav a.active { color: var(--primary); }
+
+/* Main Layout */
+.main { display: grid; grid-template-columns: 1fr 320px; gap: 40px; padding: 48px 0; align-items: start; }
+
+/* Featured Post */
+.featured-post {
+    background: white; border-radius: var(--radius); overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,.05); margin-bottom: 32px;
+    display: grid; grid-template-columns: 1fr 1fr;
+}
+.featured-img {
+    min-height: 260px;
+    background: linear-gradient(135deg, #2563eb, #6366f1);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 64px; color: rgba(255,255,255,.4);
+}
+.featured-body { padding: 36px; display: flex; flex-direction: column; justify-content: center; }
+.featured-tag { display: inline-block; padding: 3px 10px; background: var(--primary-light); color: var(--primary); border-radius: 4px; font-size: 12px; font-weight: 700; margin-bottom: 12px; width: fit-content; }
+.featured-body h2 { font-size: 22px; font-weight: 800; color: var(--dark); margin-bottom: 8px; line-height: 1.4; }
+.featured-body h2 a:hover { color: var(--primary); }
+.featured-body p { font-size: 14px; color: var(--gray-500); margin-bottom: 16px; line-height: 1.8; }
+.featured-body .meta { font-size: 12px; color: var(--gray-500); display: flex; gap: 16px; }
+
+/* Post List */
+.post-list { display: flex; flex-direction: column; gap: 16px; }
+.post-item {
+    background: white; padding: 28px 32px; border-radius: var(--radius);
+    box-shadow: 0 1px 3px rgba(0,0,0,.05); transition: .2s;
+}
+.post-item:hover { box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+.post-item h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+.post-item h3 a { color: var(--dark); }
+.post-item h3 a:hover { color: var(--primary); }
+.post-item .excerpt { font-size: 14px; color: var(--gray-500); margin-bottom: 12px; line-height: 1.7; }
+.post-item .meta { font-size: 12px; color: var(--gray-500); display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.post-item .tag { padding: 2px 8px; background: var(--gray-100); border-radius: 4px; font-size: 11px; color: var(--gray-500); }
+
+/* Sidebar */
+.sidebar > div { background: white; padding: 24px; border-radius: var(--radius); margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,.05); }
+.sidebar h4 { font-size: 15px; font-weight: 700; color: var(--dark); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 2px solid var(--gray-100); }
+.author-card { text-align: center; }
+.author-avatar { width: 72px; height: 72px; border-radius: 50%; background: linear-gradient(135deg, #2563eb, #06b6d4); color: white; display: flex; align-items: center; justify-content: center; font-size: 28px; font-weight: 900; margin: 0 auto 14px; }
+.author-card h4 { border: none; margin-bottom: 4px; padding: 0; }
+.author-card .role { font-size: 13px; color: var(--gray-500); margin-bottom: 12px; }
+.author-card .bio { font-size: 13px; color: var(--gray-500); line-height: 1.7; margin-bottom: 16px; }
+.author-card .socials { display: flex; justify-content: center; gap: 10px; }
+.author-card .socials a { width: 32px; height: 32px; border-radius: 50%; background: var(--gray-100); display: flex; align-items: center; justify-content: center; color: var(--gray-500); font-size: 14px; transition: .2s; }
+.author-card .socials a:hover { background: var(--primary); color: white; }
+
+.tag-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag-cloud a { padding: 5px 12px; background: var(--gray-100); border-radius: 50px; font-size: 12px; color: var(--gray-700); transition: .2s; }
+.tag-cloud a:hover { background: var(--primary-light); color: var(--primary); }
+
+/* Pagination */
+.pagination { display: flex; justify-content: center; gap: 6px; margin-top: 32px; }
+.pagination a, .pagination span { width: 38px; height: 38px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 500; border: 1px solid var(--gray-300); background: white; transition: .2s; }
+.pagination a:hover { border-color: var(--primary); color: var(--primary); }
+.pagination .current { background: var(--primary); color: white; border-color: var(--primary); }
+.pagination .dots { border: none; background: none; }
+
+/* Footer */
+footer { background: var(--dark); color: rgba(255,255,255,.5); padding: 32px 0; text-align: center; font-size: 13px; margin-top: 48px; }
+
+@media (max-width: 768px) {
+    .main { grid-template-columns: 1fr; }
+    .featured-post { grid-template-columns: 1fr; }
+    .featured-img { height: 180px; }
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <a href="index.html" class="header-logo"><i class="fa-solid fa-code"></i> 小舟的博客</a>
+        <nav class="header-nav">
+            <a href="index.html" class="active">文章</a>
+            <a href="#">前端</a>
+            <a href="#">小程序</a>
+            <a href="#">教程</a>
+            <a href="#">关于我</a>
+        </nav>
+    </div>
+</header>
+
+<div class="container main">
+
+    <!-- 文章列表 -->
+    <div class="content">
+        <!-- 精选文章 -->
+        <div class="featured-post">
+            <div class="featured-img"><i class="fa-solid fa-rocket"></i></div>
+            <div class="featured-body">
+                <span class="featured-tag">精选</span>
+                <h2><a href="article.html">2026 年前端开发趋势：AI 驱动的新范式</a></h2>
+                <p>从 Vibe Coding 到 AI Copilot，前端开发正在经历一场前所未有的变革。本文梳理了 2026 年最值得关注的 5 个趋势。</p>
+                <div class="meta"><span><i class="fa-regular fa-calendar"></i> 2026-06-28</span><span><i class="fa-regular fa-eye"></i> 2.3k 阅读</span><span><i class="fa-regular fa-clock"></i> 8 分钟</span></div>
+            </div>
+        </div>
+
+        <!-- 文章列表 -->
+        <div class="post-list">
+            <div class="post-item">
+                <h3><a href="article.html">企业官网从 0 到上线：我的完整开发流程</a></h3>
+                <p class="excerpt">接手一个企业官网项目后，从需求沟通、设计定稿到代码开发、部署上线的全过程复盘。附踩坑记录和客户沟通技巧。</p>
+                <div class="meta">
+                    <span><i class="fa-regular fa-calendar"></i> 2026-06-25</span>
+                    <span><i class="fa-regular fa-eye"></i> 1.8k 阅读</span>
+                    <span class="tag">网站建设</span><span class="tag">项目管理</span>
+                </div>
+            </div>
+            <div class="post-item">
+                <h3><a href="article.html">微信小程序性能优化的 7 个实用技巧</a></h3>
+                <p class="excerpt">小程序加载慢？页面卡顿？本文总结了 7 个经过实战验证的优化方案，附代码示例和效果对比数据。</p>
+                <div class="meta">
+                    <span><i class="fa-regular fa-calendar"></i> 2026-06-20</span>
+                    <span><i class="fa-regular fa-eye"></i> 3.1k 阅读</span>
+                    <span class="tag">小程序</span><span class="tag">性能优化</span>
+                </div>
+            </div>
+            <div class="post-item">
+                <h3><a href="article.html">CSS Grid 实战：5 种常见布局一行代码搞定</a></h3>
+                <p class="excerpt">Flexbox 用惯了？CSS Grid 在处理二维布局时有天然优势。本文用 5 个真实案例带你快速上手 Grid 布局。</p>
+                <div class="meta">
+                    <span><i class="fa-regular fa-calendar"></i> 2026-06-15</span>
+                    <span><i class="fa-regular fa-eye"></i> 2.6k 阅读</span>
+                    <span class="tag">CSS</span><span class="tag">前端</span>
+                </div>
+            </div>
+            <div class="post-item">
+                <h3><a href="article.html">如何给客户报价不亏本？前端接单定价指南</a></h3>
+                <p class="excerpt">很多新手接单时报价偏低，做完才发现亏了。本文分享一套实用的报价公式和谈判话术，帮你合理定价。</p>
+                <div class="meta">
+                    <span><i class="fa-regular fa-calendar"></i> 2026-06-10</span>
+                    <span><i class="fa-regular fa-eye"></i> 4.2k 阅读</span>
+                    <span class="tag">接单</span><span class="tag">经验</span>
+                </div>
+            </div>
+            <div class="post-item">
+                <h3><a href="article.html">Tailwind CSS vs 原生 CSS：我为什么选择了前者</a></h3>
+                <p class="excerpt">经过 3 个项目的实际对比，分享一下 Tailwind CSS 在生产环境中的真实体验，以及它到底适不适合你的项目。</p>
+                <div class="meta">
+                    <span><i class="fa-regular fa-calendar"></i> 2026-06-05</span>
+                    <span><i class="fa-regular fa-eye"></i> 1.5k 阅读</span>
+                    <span class="tag">CSS</span><span class="tag">工具</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 分页 -->
+        <div class="pagination">
+            <span class="current">1</span>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <span class="dots">…</span>
+            <a href="#">8</a>
+            <a href="#"><i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+    </div>
+
+    <!-- 侧边栏 -->
+    <aside class="sidebar">
+        <div class="author-card">
+            <div class="author-avatar">舟</div>
+            <h4>前端开发者小舟</h4>
+            <p class="role">前端开发 · 3年经验</p>
+            <p class="bio">专注企业官网和小程序开发。<br>热爱分享，用代码创造价值。</p>
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-weixin"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-zhihu"></i></a>
+                <a href="#"><i class="fa-regular fa-envelope"></i></a>
+            </div>
+        </div>
+        <div>
+            <h4>文章分类</h4>
+            <div class="tag-cloud">
+                <a href="#">前端开发</a><a href="#">小程序</a><a href="#">CSS</a>
+                <a href="#">JavaScript</a><a href="#">网站建设</a><a href="#">性能优化</a>
+                <a href="#">接单经验</a><a href="#">工具推荐</a><a href="#">React</a>
+            </div>
+        </div>
+    </aside>
+</div>
+
+<footer>
+    <p>© 2026 前端开发者小舟. Built with ❤️ and pure HTML/CSS.</p>
+</footer>
+
+</body>
+</html>
